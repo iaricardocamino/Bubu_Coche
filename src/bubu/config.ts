@@ -138,7 +138,7 @@ export const CONFIG = {
   // Estas fotos también son las que caen por la página, en bucle. Pon las tuyas en public/fotos/
   fotos: [
     { archivo: "/fotos/foto-1.jpg", pie: "Nosotros, el día que sea" },
-    { archivo: "/fotos/foto-2.jpg", pie: "Mi copiloto favorita" },
+    { archivo: "/fotos/foto-2.jpg", pie: "Mi conductora favorita" },
     { archivo: "/fotos/foto-3.jpg", pie: "Un día cualquiera" },
     { archivo: "/fotos/foto-4.jpg", pie: "Risas aseguradas" },
     { archivo: "/fotos/foto-5.jpg", pie: "Bubu" },
